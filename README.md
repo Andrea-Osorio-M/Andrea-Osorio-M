@@ -21,9 +21,9 @@ Member of Team Apolo404, which won the local challenge in Duitama, Boyacá, and 
 | Project | What it demonstrates | Explore |
 | :--- | :--- | :--- |
 | **LUNAR-SIGHT** · Collaborative challenge project | Scientific data visualization, interactive 3D terrain, and analysis of sunlight and Earth visibility at lunar south-pole landing sites. The project uses TypeScript, Three.js and Python. | [Live app](https://apolo404-alunizaje.vercel.app/) · [Team repository](https://github.com/ivangomezgb/LUNAR-SIGHT) |
-| **CAMCLUBCOL** · Independent client project | Planning, interface design, development and deployment of an institutional website for Cámara Legal de Clubs Nocturnos de Colombia. | [Website](https://camoralegalcolombia.com/) |
+| **CAMCLUBCOL** · Independent client project | Planning, interface design, development and deployment of an institutional website for Cámara Legal de Clubs Nocturnos de Colombia. | [Website](https://camaralegalcolombia.com/) |
 | **CyberWhatIf** · Collaborative academic project | Web security assessment and risk prioritization, with a Python/FastAPI backend and integration with OWASP ZAP in the full laboratory environment. | [Live app](https://cyberwhatif-final.vercel.app/) · [Team repository](https://github.com/Davidcasstella/CYBER-WHAT-IF-FINAL) |
-| **Computational naval simulation** · Collaborative academic project | Educational computational modeling, numerical analysis, probability and interactive visualization. | [Demo](https://proyectosimulacion-seven.vercel.app/) · [Repository](https://github.com/Andrea-Osorio-M/ProyectoSimulacion) |
+| **Computational naval simulation** · Academic project | Educational computational modeling, numerical analysis, probability and interactive visualization. | [Demo](https://proyectosimulacion-seven.vercel.app/) · [Repository](https://github.com/Andrea-Osorio-M/ProyectoSimulacion) |
 
 ## Technologies & tools
 
